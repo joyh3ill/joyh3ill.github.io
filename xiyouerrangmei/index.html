@@ -1,0 +1,1156 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>稀幼儿_稀幼儿营养辅食指南_稀幼儿成长方案</title>
+<meta name="description" content="稀幼儿是专注0-3岁婴幼儿营养与成长的品牌，提供稀幼儿辅食配方、喂养建议与成长方案，帮助家庭轻松科学地陪伴宝宝成长。">
+<meta name="keywords" content="稀幼儿,稀幼儿营养,稀幼儿辅食,稀幼儿成长,婴幼儿喂养">
+<meta name="author" content="稀幼儿">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231f7a6d'/><text x='50' y='68' font-size='48' text-anchor='middle' fill='%23fff' font-family='sans-serif'>稀</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "稀幼儿",
+  "url": "https://www.xiyouer.example.com/",
+  "logo": "https://www.xiyouer.example.com/logo.png",
+  "description": "稀幼儿是专注0-3岁婴幼儿营养与成长的品牌，提供稀幼儿辅食配方、喂养建议与成长方案。",
+  "sameAs": [
+    "https://www.xiyouer.example.com/about",
+    "https://www.xiyouer.example.com/nutrition"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "客户服务",
+    "telephone": "+86-400-800-2026",
+    "availableLanguage": "Chinese"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f7a6d;
+  --brand-dark:#15584f;
+  --brand-light:#e6f3f1;
+  --accent:#f6a623;
+  --accent-soft:#fdf1dc;
+  --ink:#1c2b2a;
+  --ink-soft:#4a5d5a;
+  --line:#dbe7e5;
+  --bg:#f7fbfa;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(21,88,79,.10);
+  --shadow-hover:0 18px 40px rgba(21,88,79,.18);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.5vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:var(--white)}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:var(--brand-dark);
+  color:#d9eeea;
+  font-size:.8rem;
+  padding:.5rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;align-items:center}
+.topbar strong{color:#fff}
+.topbar span{opacity:.9}
+
+/* 导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.5rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.65rem;height:.65rem;border-radius:50%;background:var(--accent);display:inline-block}
+nav ul{display:flex;gap:1.6rem;align-items:center}
+nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.35rem 0;position:relative;transition:color .25s;
+}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+  background:var(--brand);transition:width .28s ease;border-radius:2px;
+}
+nav a:hover,nav a:focus-visible{color:var(--brand)}
+nav a:hover::after,nav a:focus-visible::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:.6rem}
+.nav-cta{
+  background:var(--brand);color:#fff;padding:.55rem 1.2rem;border-radius:999px;
+  font-size:.88rem;font-weight:700;transition:background .25s,transform .25s,box-shadow .25s;
+}
+.nav-cta:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:var(--shadow)}
+.menu-toggle{
+  display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;background:#fff;
+}
+.menu-toggle span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.28s}
+.menu-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(246,166,35,.22),transparent 46%),
+    radial-gradient(circle at 10% 80%,rgba(31,122,109,.18),transparent 50%),
+    linear-gradient(160deg,#eef8f6 0%,#f7fbfa 60%,#eaf4ff 100%);
+  padding:clamp(3rem,7vw,5.6rem) 0 clamp(3rem,6vw,4.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -30% -10%;height:46%;
+  background:radial-gradient(ellipse at center,rgba(31,122,109,.10),transparent 70%);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.4rem);
+  align-items:center;position:relative;z-index:2;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--white);border:1px solid var(--line);color:var(--brand-dark);
+  padding:.35rem .9rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:0 4px 14px rgba(31,122,109,.08);margin-bottom:1rem;
+}
+.eyebrow .pulse{
+  width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);
+  box-shadow:0 0 0 0 rgba(246,166,35,.6);animation:pulse 2.2s infinite;
+}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(246,166,35,0)}100%{box-shadow:0 0 0 0 rgba(246,166,35,0)}}
+h1{
+  font-size:clamp(2rem,4.6vw,3.15rem);line-height:1.22;font-weight:800;
+  letter-spacing:-.01em;margin-bottom:1rem;
+}
+h1 em{font-style:normal;color:var(--brand);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.08em;height:.34em;
+  background:rgba(246,166,35,.34);z-index:-1;border-radius:4px;
+}
+.hero p.lead{color:var(--ink-soft);font-size:1.05rem;max-width:52ch;margin-bottom:1.6rem}
+.hero-btns{display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:1.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.85rem 1.7rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(31,122,109,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:var(--shadow-hover)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.8rem}
+.stat b{display:block;font-size:1.6rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(21,88,79,.20);
+  border:6px solid #fff;background:#fff;
+}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;transition:transform .8s ease}
+.hero-visual:hover .frame img{transform:scale(1.05)}
+.float-card{
+  position:absolute;background:#fff;border-radius:16px;padding:.85rem 1.05rem;
+  box-shadow:var(--shadow);display:flex;align-items:center;gap:.7rem;
+  font-size:.82rem;font-weight:700;animation:floaty 5s ease-in-out infinite;
+}
+.float-card small{display:block;font-weight:500;color:var(--ink-soft);font-size:.72rem}
+.float-card .ic{
+  width:36px;height:36px;border-radius:10px;background:var(--accent-soft);
+  display:grid;place-items:center;font-size:1.1rem;color:var(--brand-dark);
+}
+.fc-1{left:-1.5rem;bottom:2.2rem}
+.fc-2{right:-1rem;top:1.6rem;animation-delay:1.4s}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+
+/* 通用 section */
+section{padding:clamp(2.8rem,6vw,4.8rem) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(1.6rem,3vw,2.6rem)}
+.sec-tag{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.6rem;
+}
+h2{font-size:clamp(1.55rem,3vw,2.25rem);line-height:1.3;font-weight:800;margin-bottom:.7rem}
+.sec-head p{color:var(--ink-soft)}
+h3{font-size:1.16rem;font-weight:800;margin-bottom:.5rem;line-height:1.4}
+
+/* 筛选与搜索 */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;margin-bottom:1.8rem;box-shadow:0 4px 16px rgba(31,122,109,.06);
+}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag-btn{
+  padding:.4rem 1rem;border-radius:999px;font-size:.85rem;font-weight:700;
+  background:var(--brand-light);color:var(--brand-dark);transition:.25s;
+}
+.tag-btn:hover{background:#d3ebe7}
+.tag-btn.active{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,122,109,.25)}
+.search-wrap{position:relative;min-width:210px;flex:1;max-width:320px}
+.search-wrap input{
+  width:100%;padding:.6rem 1rem .6rem 2.4rem;border-radius:999px;
+  border:1.5px solid var(--line);background:#f8fcfb;font-size:.88rem;color:var(--ink);
+  transition:border-color .25s,box-shadow .25s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,122,109,.12)}
+.search-wrap svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);width:16px;height:16px;stroke:var(--ink-soft)}
+.result-tip{font-size:.83rem;color:var(--ink-soft);margin-bottom:1rem;min-height:1.4em}
+
+/* 配方卡片 */
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:1.4rem;
+}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c6e2dd}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/11;background:var(--brand-light)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card:hover .card-img img{transform:scale(1.07)}
+.card-badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.72rem;font-weight:800;padding:.28rem .7rem;border-radius:999px;
+}
+.card-body{padding:1.2rem 1.25rem 1.35rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.35rem;padding-top:.8rem;border-top:1px dashed var(--line)}
+.meta-left{display:flex;align-items:center;gap:.55rem;font-size:.8rem;color:var(--ink-soft)}
+.mini-avatar{width:28px;height:28px;border-radius:50%;object-fit:cover}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.82rem;font-weight:700;
+  color:var(--ink-soft);padding:.3rem .7rem;border-radius:999px;transition:.25s;
+}
+.like-btn:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-light);color:var(--brand)}
+.like-btn.liked .heart{transform:scale(1.18)}
+.heart{display:inline-block;transition:transform .3s}
+.card-actions{display:flex;gap:.4rem;margin-top:.2rem}
+.icon-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.3rem;
+  padding:.5rem .6rem;border-radius:10px;font-size:.8rem;font-weight:700;
+  background:#f4f9f8;color:var(--ink-soft);border:1px solid var(--line);transition:.25s;
+}
+.icon-btn:hover{background:var(--brand-light);color:var(--brand);border-color:#bfe0db}
+.icon-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* 成长时间轴 */
+.timeline{position:relative;padding-left:0}
+.timeline::before{
+  content:"";position:absolute;left:clamp(20px,6vw,50%);top:0;bottom:0;width:2px;
+  background:linear-gradient(180deg,var(--brand),rgba(31,122,109,.15));transform:translateX(-50%);
+}
+.tl-item{
+  position:relative;width:50%;padding:0 2.6rem 2.4rem 0;
+  display:flex;justify-content:flex-end;
+}
+.tl-item:nth-child(even){margin-left:50%;padding:0 0 2.4rem 2.6rem;justify-content:flex-start}
+.tl-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;box-shadow:0 6px 20px rgba(31,122,109,.07);max-width:420px;
+  transition:transform .3s,box-shadow .3s;
+}
+.tl-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.tl-card h3{color:var(--brand-dark)}
+.tl-card p{font-size:.9rem;color:var(--ink-soft)}
+.tl-time{
+  display:inline-block;background:var(--accent-soft);color:#8a5a00;font-weight:800;
+  font-size:.78rem;padding:.22rem .7rem;border-radius:999px;margin-bottom:.6rem;
+}
+.tl-item::after{
+  content:"";position:absolute;top:.4rem;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 5px rgba(31,122,109,.14);
+}
+.tl-item:nth-child(odd)::after{right:-7px}
+.tl-item:nth-child(even)::after{left:-7px}
+
+/* 营养要点 */
+.pillars{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.3rem;
+}
+.pillar{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.4rem;transition:transform .3s,box-shadow .3s,border-color .3s;
+  position:relative;overflow:hidden;
+}
+.pillar::before{
+  content:"";position:absolute;top:0;left:0;width:100%;height:4px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));
+  transform:scaleX(0);transform-origin:left;transition:transform .4s ease;
+}
+.pillar:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c6e2dd}
+.pillar:hover::before{transform:scaleX(1)}
+.pillar .num{
+  font-size:.78rem;font-weight:800;letter-spacing:.14em;color:var(--brand);
+  display:block;margin-bottom:.7rem;
+}
+.pillar p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 数据面板 */
+.metrics{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:1.2rem;
+  background:linear-gradient(135deg,#1f7a6d,#15584f);
+  border-radius:24px;padding:clamp(1.6rem,3.5vw,2.8rem);
+  color:#e9f6f4;box-shadow:0 20px 50px rgba(21,88,79,.28);
+}
+.metric b{display:block;font-size:clamp(1.7rem,3vw,2.4rem);color:#fff;line-height:1.2;letter-spacing:-.02em}
+.metric span{font-size:.86rem;opacity:.88}
+.metric{padding-left:1rem;border-left:2px solid rgba(255,255,255,.18)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem;max-width:900px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  transition:border-color .25s,box-shadow .25s;
+}
+.faq-item.open{border-color:#bfe0db;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  text-align:left;padding:1.05rem 1.3rem;font-weight:700;font-size:1rem;color:var(--ink);
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .chev{
+  flex:0 0 auto;width:26px;height:26px;border-radius:50%;background:var(--brand-light);
+  color:var(--brand);display:grid;place-items:center;font-size:1rem;transition:transform .3s,background .3s;
+}
+.faq-item.open .chev{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .38s ease,padding .3s ease;
+  padding:0 1.3rem;color:var(--ink-soft);font-size:.92rem;
+}
+.faq-item.open .faq-a{max-height:460px;padding:0 1.3rem 1.2rem}
+
+/* 资讯 / 评论 */
+.two-col{display:grid;grid-template-columns:1.35fr .95fr;gap:1.6rem;align-items:start}
+.news-list{display:grid;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:72px 1fr;gap:1rem;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow);border-color:#c6e2dd}
+.news-date{
+  background:var(--brand-light);border-radius:12px;display:grid;place-items:center;
+  color:var(--brand-dark);font-weight:800;line-height:1.3;padding:.6rem .3rem;font-size:.78rem;
+}
+.news-date b{display:block;font-size:1.25rem}
+.news-item p{font-size:.88rem;color:var(--ink-soft)}
+.comment-box{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 6px 22px rgba(31,122,109,.06);
+}
+.comment-box h3{margin-bottom:.9rem}
+.comment-list{display:grid;gap:.85rem;margin-bottom:1.1rem}
+.comment{
+  display:flex;gap:.7rem;font-size:.88rem;color:var(--ink-soft);
+  padding-bottom:.85rem;border-bottom:1px dashed var(--line);
+}
+.comment:last-child{border-bottom:none;padding-bottom:0}
+.comment img{width:34px;height:34px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.comment b{color:var(--ink);display:block;font-size:.86rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:150px;padding:.65rem .9rem;border-radius:10px;border:1.5px solid var(--line);
+  background:#f8fcfb;font-size:.88rem;color:var(--ink);
+}
+.comment-form input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,122,109,.1)}
+.comment-form button{
+  background:var(--brand);color:#fff;padding:.65rem 1.3rem;border-radius:10px;font-weight:700;font-size:.88rem;
+  transition:background .25s,transform .25s;
+}
+.comment-form button:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.chip-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.chip-actions button{
+  padding:.45rem .95rem;border-radius:999px;background:#f4f9f8;border:1px solid var(--line);
+  font-size:.82rem;font-weight:700;color:var(--ink-soft);transition:.25s;
+}
+.chip-actions button:hover{background:var(--brand-light);color:var(--brand);border-color:#bfe0db}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#eaf6f4,#fdf3e3);
+  border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;
+  border:1px solid var(--line);
+}
+.cta h2{margin-bottom:.5rem}
+.cta p{color:var(--ink-soft);max-width:52ch}
+.cta .btn-primary{flex:0 0 auto}
+
+/* Footer */
+footer{background:#123f38;color:#c9e2de;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.85rem;letter-spacing:.04em}
+footer p,footer li{font-size:.86rem;line-height:1.9}
+footer a{color:#c9e2de;transition:color .25s}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.14);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;opacity:.85;
+}
+
+/* 回到顶部 & Toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;display:grid;place-items:center;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;transform:translateY(12px);
+  transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,140%);
+  background:#123f38;color:#fff;padding:.75rem 1.4rem;border-radius:999px;
+  font-size:.86rem;font-weight:700;box-shadow:var(--shadow-hover);z-index:90;
+  transition:transform .38s cubic-bezier(.2,.8,.3,1);white-space:nowrap;
+}
+.toast.show{transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-visual{order:-1}
+  .fc-1{left:.5rem;bottom:.8rem}
+  .fc-2{right:.5rem;top:.8rem}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 34px rgba(21,88,79,.12);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.open{max-height:420px}
+  nav ul{flex-direction:column;align-items:stretch;gap:0;padding:.5rem 5vw 1rem}
+  nav a{display:block;padding:.85rem 0;border-bottom:1px solid var(--line)}
+  nav a::after{display:none}
+  .menu-toggle{display:flex}
+  .nav-cta{display:none}
+  .timeline::before{left:8px}
+  .tl-item,.tl-item:nth-child(even){
+    width:100%;margin-left:0;padding:0 0 1.8rem 2rem;justify-content:flex-start;
+  }
+  .tl-item::after,.tl-item:nth-child(even)::after{left:1px;right:auto}
+  .tl-card{max-width:none}
+}
+@media (max-width:600px){
+  .hero-stats{gap:1.1rem}
+  .stat b{font-size:1.3rem}
+  .footer-grid{grid-template-columns:1fr}
+  .news-item{grid-template-columns:56px 1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .float-card{font-size:.74rem;padding:.6rem .8rem}
+  .float-card .ic{width:30px;height:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>稀幼儿营养研究中心 · <strong>每周三更新</strong> 辅食与喂养内容</span>
+    <span>客服热线 <strong>400-800-2026</strong> · 2026年12月</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="稀幼儿首页">
+      <span class="dot" aria-hidden="true"></span>稀幼儿
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#recipes">稀幼儿辅食</a></li>
+        <li><a href="#growth">成长阶段</a></li>
+        <li><a href="#nutrition">营养要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a class="nav-cta" href="#contact">预约营养咨询</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="pulse" aria-hidden="true"></span>2026 稀幼儿成长季 · 秋冬喂养专题</span>
+        <h1 id="hero-title">稀幼儿，让每一口辅食都成为<em>成长的底气</em></h1>
+        <p class="lead">稀幼儿专注 0—3 岁婴幼儿营养与喂养方式研究，从社区门诊的喂养记录出发，沉淀出可复制、可执行的稀幼儿辅食方案与阶段化成长建议，让家长在忙碌的日常里也能把营养做对。</p>
+        <div class="hero-btns">
+          <a class="btn btn-primary" href="#recipes">查看本期稀幼儿辅食</a>
+          <a class="btn btn-ghost" href="#growth">按阶段查方案</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128+</b><span>稀幼儿辅食搭配条目</span></div>
+          <div class="stat"><b>0—3岁</b><span>覆盖喂养关键期</span></div>
+          <div class="stat"><b>36城</b><span>社区喂养记录样本</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=960&q=70" alt="家长用勺子给稀幼儿准备细腻的果蔬泥辅食" loading="eager" width="960" height="720">
+        </div>
+        <div class="float-card fc-1">
+          <span class="ic" aria-hidden="true">🥣</span>
+          <span>今日推荐<small>南瓜小米细糊 · 7月龄+</small></span>
+        </div>
+        <div class="float-card fc-2">
+          <span class="ic" aria-hidden="true">📈</span>
+          <span>成长曲线<small>连续 12 周稳步上扬</small></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 辅食配方筛选 -->
+  <section id="recipes" aria-labelledby="recipes-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Recipes &amp; Feeding</span>
+        <h2 id="recipes-title">稀幼儿辅食：按阶段选，按口味搭</h2>
+        <p>稀幼儿辅食强调“质地递进、单一引入、观察反馈”。以下条目来自稀幼儿营养研究中心的季度整理，可按标签筛选，也可直接搜索食材或关键词。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="tags" role="group" aria-label="按阶段与食材筛选">
+          <button class="tag-btn active" data-filter="all">全部</button>
+          <button class="tag-btn" data-filter="6月龄">6月龄起步</button>
+          <button class="tag-btn" data-filter="8月龄">8月龄进阶</button>
+          <button class="tag-btn" data-filter="12月龄">12月龄咀嚼</button>
+          <button class="tag-btn" data-filter="谷物">谷物</button>
+          <button class="tag-btn" data-filter="蔬果">蔬果</button>
+          <button class="tag-btn" data-filter="鱼肉">鱼肉蛋白</button>
+        </div>
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+          <input type="search" id="searchInput" placeholder="搜索食材或阶段，如：南瓜、8月龄" aria-label="搜索稀幼儿辅食条目">
+        </div>
+      </div>
+      <p class="result-tip" id="resultTip" role="status" aria-live="polite"></p>
+
+      <div class="card-grid" id="cardGrid">
+        <!-- 卡片由下方静态与脚本共同呈现 -->
+        <article class="card" data-tags="6月龄 谷物">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=700&q=70" alt="细腻顺滑的稀幼儿小米南瓜糊，适合6月龄起步阶段" loading="lazy" width="700" height="480">
+            <span class="card-badge">6月龄起步</span>
+          </div>
+          <div class="card-body">
+            <h3>小米南瓜细糊</h3>
+            <p>小米打浆后过筛，与蒸熟南瓜按 2:1 调和，稀幼儿初尝质地细腻，不易噎呛。建议连续三天少量试喂，记录排便与精神状态。</p>
+            <div class="card-meta">
+              <span class="meta-left"><img class="mini-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=60" alt="稀幼儿营养顾问林老师头像" loading="lazy" width="28" height="28">林老师</span>
+              <button class="like-btn" type="button" data-count="186"><span class="heart" aria-hidden="true">♥</span><span class="num">186</span></button>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="小米南瓜细糊 · 稀幼儿辅食推荐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="8月龄 蔬果">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=700&q=70" alt="切块的西兰花与胡萝卜，用于制作稀幼儿颗粒状辅食" loading="lazy" width="700" height="480">
+            <span class="card-badge">8月龄进阶</span>
+          </div>
+          <div class="card-body">
+            <h3>西兰花胡萝卜小碎粒</h3>
+            <p>蔬菜焯水后切成 3 毫米小粒，保留轻微颗粒感。稀幼儿在这一阶段开始练习舌头推动食物，适度颗粒有助于口腔运动发育。</p>
+            <div class="card-meta">
+              <span class="meta-left"><img class="mini-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=60" alt="稀幼儿喂养指导程老师头像" loading="lazy" width="28" height="28">程老师</span>
+              <button class="like-btn" type="button" data-count="142"><span class="heart" aria-hidden="true">♥</span><span class="num">142</span></button>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="西兰花胡萝卜小碎粒 · 稀幼儿辅食推荐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="12月龄 鱼肉">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=700&q=70" alt="细嫩鳕鱼搭配微量蔬菜的稀幼儿手指食物" loading="lazy" width="700" height="480">
+            <span class="card-badge">12月龄咀嚼</span>
+          </div>
+          <div class="card-body">
+            <h3>鳕鱼蔬菜手指条</h3>
+            <p>鳕鱼去刺后与土豆泥、胡萝卜碎混匀，蒸制成条状手指食物。稀幼儿抓握进食时能锻炼手眼协调，同时也补充优质蛋白。</p>
+            <div class="card-meta">
+              <span class="meta-left"><img class="mini-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=60" alt="稀幼儿营养师苏老师头像" loading="lazy" width="28" height="28">苏老师</span>
+              <button class="like-btn" type="button" data-count="208"><span class="heart" aria-hidden="true">♥</span><span class="num">208</span></button>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="鳕鱼蔬菜手指条 · 稀幼儿辅食推荐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="6月龄 蔬果">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=70" alt="颜色清新的稀幼儿果泥与蔬菜泥小碗排列" loading="lazy" width="700" height="480">
+            <span class="card-badge">6月龄起步</span>
+          </div>
+          <div class="card-body">
+            <h3>苹果雪梨双果泥</h3>
+            <p>蒸熟的苹果与雪梨按 1:1 打成泥，口感清甜。稀幼儿初添水果时宜蒸熟，减少肠胃负担，避免直接喂食生冷果泥。</p>
+            <div class="card-meta">
+              <span class="meta-left"><img class="mini-avatar" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=60" alt="稀幼儿营养顾问林老师头像" loading="lazy" width="28" height="28">林老师</span>
+              <button class="like-btn" type="button" data-count="97"><span class="heart" aria-hidden="true">♥</span><span class="num">97</span></button>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="苹果雪梨双果泥 · 稀幼儿辅食推荐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="8月龄 谷物">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="松软的稀幼儿杂粮蒸糕，便于小手抓握" loading="lazy" width="700" height="480">
+            <span class="card-badge">8月龄进阶</span>
+          </div>
+          <div class="card-body">
+            <h3>杂粮软蒸糕</h3>
+            <p>小米粉、燕麦粉与蛋黄调成糊，蒸成松软小块。稀幼儿进食可练习牙齿切咬，蒸糕湿度高，不易掉渣造成呛咳。</p>
+            <div class="card-meta">
+              <span class="meta-left"><img class="mini-avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=80&q=60" alt="稀幼儿喂养指导程老师头像" loading="lazy" width="28" height="28">程老师</span>
+              <button class="like-btn" type="button" data-count="131"><span class="heart" aria-hidden="true">♥</span><span class="num">131</span></button>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="杂粮软蒸糕 · 稀幼儿辅食推荐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="12月龄 蔬果">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=700&q=70" alt="色彩丰富的稀幼儿蔬菜番茄小煮菜" loading="lazy" width="700" height="480">
+            <span class="card-badge">12月龄咀嚼</span>
+          </div>
+          <div class="card-body">
+            <h3>番茄豆腐小煮菜</h3>
+            <p>番茄去皮打泥，与嫩豆腐小块同煮，酸甜开胃。稀幼儿阶段可逐步增加食物种类，但每餐仍保持两到三种主要食材为宜。</p>
+            <div class="card-meta">
+              <span class="meta-left"><img class="mini-avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=80&q=60" alt="稀幼儿营养师苏老师头像" loading="lazy" width="28" height="28">苏老师</span>
+              <button class="like-btn" type="button" data-count="165"><span class="heart" aria-hidden="true">♥</span><span class="num">165</span></button>
+            </div>
+            <div class="card-actions">
+              <button class="icon-btn fav-btn" type="button">☆ 收藏</button>
+              <button class="icon-btn copy-btn" type="button" data-copy="番茄豆腐小煮菜 · 稀幼儿辅食推荐">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="empty-state" id="emptyState" hidden>
+          暂时没有匹配的稀幼儿辅食条目，试试换一个食材名称或阶段标签。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长时间轴 -->
+  <section id="growth" aria-labelledby="growth-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Growth Path</span>
+        <h2 id="growth-title">稀幼儿成长时序：每个阶段的喂养重点</h2>
+        <p>喂养不是一张固定的时间表，而是一条随孩子反应不断调整的曲线。稀幼儿把 0—3 岁拆成四个观察窗口，帮助家长判断“什么时候该换质地、什么时候该加量”。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="tl-card">
+            <span class="tl-time">4—6 月龄 · 信号识别</span>
+            <h3>从观察信号开始</h3>
+            <p>挺舌反射减弱、能稳稳抬头、对食物表现出兴趣，是开始尝试稀幼儿辅食的常见信号。此阶段以泥糊状、单一食材为主，每天一次、每次一到两勺即可。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card">
+            <span class="tl-time">7—9 月龄 · 质地递进</span>
+            <h3>从顺滑到细颗粒</h3>
+            <p>稀幼儿辅食在这一阶段由泥过渡到碎末，家长可用勺背轻压食材，保留轻微颗粒。每天两餐，逐步引入蛋黄、鱼肉与豆制品，并继续记录进食后的反应。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card">
+            <span class="tl-time">10—14 月龄 · 自主抓握</span>
+            <h3>手指食物与自主进食</h3>
+            <p>蒸软的胡萝卜条、软蒸糕、鱼肉条都适合放在餐盘里让孩子自己拿。稀幼儿主张“允许弄脏、允许慢”，自主抓握的价值远大于一顿吃得多干净。</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-card">
+            <span class="tl-time">15—36 月龄 · 家庭餐衔接</span>
+            <h3>逐步与家庭餐桌同步</h3>
+            <p>在不加盐、少调味的前提下，稀幼儿计划鼓励孩子与家人同桌同餐。此时的重点从“吃什么”转向“怎么一起吃”，规律的餐桌节奏比单一食材更有长期价值。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 营养要点 -->
+  <section id="nutrition" aria-labelledby="nutrition-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Nutrition Keys</span>
+        <h2 id="nutrition-title">稀幼儿营养要点：四个容易被忽略的细节</h2>
+        <p>家长最常问的是“吃多少”，但真正影响稀幼儿状态的往往是频率、质地、铁元素和进食环境。以下四点，是稀幼儿营养研究中心在长期喂养记录中反复验证的实务要点。</p>
+      </div>
+
+      <div class="pillars">
+        <div class="pillar">
+          <span class="num">01 / 铁优先</span>
+          <h3>强化铁比补钙更紧迫</h3>
+          <p>6 月龄后母乳中的铁储备逐渐下降，稀幼儿辅食应优先安排强化铁米粉、红肉泥、蛋黄等含铁食材。铁与维生素 C 同餐搭配，吸收表现通常更理想。</p>
+        </div>
+        <div class="pillar">
+          <span class="num">02 / 频率</span>
+          <h3>喂食节奏决定接受度</h3>
+          <p>稀幼儿阶段的新食物不必追求种类多，而应保证稳定的尝试频率。同一种食材连续出现三到五次，孩子的接受度通常会明显好于零散尝试。</p>
+        </div>
+        <div class="pillar">
+          <span class="num">03 / 质地</span>
+          <h3>质地升级要留有缓冲</h3>
+          <p>每一次质地变化都应给三天左右的适应期。稀幼儿在由泥转粒的过程中，若出现明显抗拒，家长可以退回上一档质地，再逐步推进。</p>
+        </div>
+        <div class="pillar">
+          <span class="num">04 / 环境</span>
+          <h3>安静餐桌带来好胃口</h3>
+          <p>减少屏幕与玩具干扰，让孩子专注感受味道与咀嚼。稀幼儿观察到，安静进餐环境下的进食量通常更稳定，餐后情绪也更平和。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据面板 -->
+  <section aria-label="稀幼儿喂养观察数据">
+    <div class="container">
+      <div class="metrics">
+        <div class="metric"><b>83%</b><span>家庭在引入稀幼儿辅食后 4 周内建立了稳定喂食节奏</span></div>
+        <div class="metric"><b>3.2 天</b><span>稀幼儿新食材的平均观察与适应周期</span></div>
+        <div class="metric"><b>1.4 次</b><span>每日稀幼儿辅食建议频次（8—12月龄区间）</span></div>
+        <div class="metric"><b>0 盐</b><span>稀幼儿辅食在一岁以内坚持不加盐的推荐原则</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">稀幼儿常见问题：家长最想弄清楚的五件事</h2>
+        <p>以下问题来自稀幼儿营养咨询热线的真实高频提问，答复以家庭可执行为前提。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>稀幼儿辅食一定要从米粉开始吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            强化铁米粉是常见起点，因为质地可控、含铁、致敏风险低。但稀幼儿并没有把它当作唯一选项，细腻的蔬菜泥、肉泥同样可以作为开头。关键是把质地做得足够顺滑，并保持连续观察。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>孩子不爱吃某样食物，还需要反复尝试吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            需要，但要换方式。稀幼儿建议把同一种食材以不同质地或搭配重新呈现，例如从泥换成碎、从单吃换成混合。连续出现八到十次仍明显抗拒时，再考虑暂停并记录。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>稀幼儿辅食需要额外加油吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            在保证总能量摄入的前提下，适量添加植物油有助于脂溶性维生素吸收。稀幼儿建议在蔬菜泥、米粉中滴入少量植物油，用量以每餐几滴为宜，具体可以咨询专业人员。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>辅食过敏怎么判断与处理？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            新食材单独引入、连续观察三天，记录皮肤、排便与呼吸状况。若出现皮疹、呕吐等反应，应立即停止该食材并寻求专业医疗意见。稀幼儿不替代医生诊断，只提供观察记录的方法参考。
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>稀幼儿辅食可以提前做好冷冻吗？</span>
+            <span class="chev" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a">
+            泥糊类辅食分装冷冻是可行的，建议使用小格模具，单次份量独立存放，并在 24 小时内冷冻。解冻后需彻底加热、自然冷却到适宜温度再喂。现做现吃仍是稀幼儿的首选推荐。
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 + 留言 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">Insights</span>
+        <h2 id="news-title">稀幼儿观察笔记：近期喂养资讯</h2>
+        <p>来自稀幼儿营养研究中心与各地社区喂养观察的简短记录，帮助家长了解近期讨论较多的喂养话题。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-date"><b>02</b>12月</div>
+            <div>
+              <h3>秋冬季节稀幼儿辅食的热度与湿度</h3>
+              <p>入冬后不少家长反映孩子对温凉食物接受度变化。稀幼儿建议辅食出锅后自然冷却至接近体温，避免过烫；同时适当增加粥糊类质地的比例，让孩子进食更从容。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>25</b>11月</div>
+            <div>
+              <h3>自主进食初期的“三不原则”</h3>
+              <p>稀幼儿在近期咨询中反复提到“不催促、不代喂、不纠结弄脏”。这三条看似简单，却是许多家庭从勺喂过渡到自主进食的关键，能显著降低孩子的餐桌抗拒。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>18</b>11月</div>
+            <div>
+              <h3>稀幼儿食材搭配中的“颜色轮换法”</h3>
+              <p>用红、黄、绿、白、紫几种颜色轮换来安排一周辅食，既方便家长快速检查种类覆盖度，也让孩子接触更多天然食材。稀幼儿建议每周至少覆盖四种颜色。</p>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-date"><b>09</b>11月</div>
+            <div>
+              <h3>关于稀幼儿辅食“份量焦虑”的回应</h3>
+              <p>孩子某一天吃得少并不等于营养不良。稀幼儿提醒家长关注一周整体的进食趋势，而不是单餐数字。记录一周总量，比盯着当下一口更有参考意义。</p>
+            </div>
+          </article>
+        </div>
+
+        <aside class="comment-box" aria-label="家长留言与互动">
+          <h3>家长留言</h3>
+          <div class="comment-list" id="commentList">
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1519345182560-3f2917c472ef?auto=format&fit=crop&w=80&q=60" alt="留言家长小满妈妈头像" loading="lazy" width="34" height="34">
+              <div><b>小满妈妈</b>按稀幼儿的 8 月龄方案试了两周，孩子对碎粒质地的接受度比预想的好很多。</div>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=60" alt="留言家长阿糖爸爸头像" loading="lazy" width="34" height="34">
+              <div><b>阿糖爸爸</b>收藏了鳕鱼蔬菜手指条，周末做了两次，孩子自己抓着吃得很投入。</div>
+            </div>
+            <div class="comment">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=60" alt="留言家长南南的头像" loading="lazy" width="34" height="34">
+              <div><b>南南</b>想问一下稀幼儿辅食里蛋黄一般几个月开始加比较稳妥？</div>
+            </div>
+          </div>
+          <form class="comment-form" id="commentForm">
+            <input type="text" id="commentInput" placeholder="写下你的喂养心得或问题…" aria-label="输入留言内容" maxlength="80">
+            <button type="submit">发表</button>
+          </form>
+          <div class="chip-actions">
+            <button type="button" id="shareBtn">分享给家人</button>
+            <button type="button" id="copyPageBtn">复制本页链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-label="联系稀幼儿">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="sec-tag">Consultation</span>
+          <h2>把稀幼儿方案带进你家的餐桌</h2>
+          <p>填写孩子月龄与近期进食困扰，稀幼儿营养顾问会在两个工作日内回电，提供一份可执行的一周喂养节奏建议。咨询免费，不做任何产品推销。</p>
+        </div>
+        <a class="btn btn-primary" href="mailto:care@xiyouer.example.com">预约营养咨询</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>稀幼儿</h4>
+        <p>稀幼儿专注 0—3 岁婴幼儿营养与喂养方式研究，以社区喂养记录为底稿，输出可执行、可复制的稀幼儿辅食与成长方案。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#recipes">稀幼儿辅食</a></li>
+          <li><a href="#growth">成长阶段</a></li>
+          <li><a href="#nutrition">营养要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#contact">预约营养咨询</a></li>
+          <li><a href="#news">喂养观察笔记</a></li>
+          <li><a href="#top">返回页首</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>热线：400-800-2026</li>
+          <li>邮箱：care@xiyouer.example.com</li>
+          <li>时间：周一至周日 9:00—21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 稀幼儿 版权所有</span>
+      <span>本页内容仅供喂养参考，具体方案请结合专业医疗建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var menuToggle = document.getElementById('menuToggle');
+  var siteNav = document.getElementById('siteNav');
+  menuToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    menuToggle.classList.toggle('open', open);
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && siteNav.classList.contains('open')){
+      siteNav.classList.remove('open');
+      menuToggle.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var resultTip = document.getElementById('resultTip');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var matchTag = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = q === '' || text.indexOf(q) !== -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    resultTip.textContent = '共显示 ' + shown + ' 条稀幼儿辅食条目' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '');
+  }
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count = Math.max(0, count - 1);
+        btn.setAttribute('data-count', count);
+        numEl.textContent = count;
+      }else{
+        btn.classList.add('liked');
+        count = count + 1;
+        btn.setAttribute('data-count', count);
+        numEl.textContent = count;
+        showToast('已为这条稀幼儿辅食点赞');
+      }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.textContent = active ? '★ 已收藏' : '☆ 收藏';
+      if(active) showToast('已收藏到我的稀幼儿清单');
+    });
+  });
+
+  /* 复制链接 */
+  function copyText(text, done){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallbackCopy(text, done); });
+    }else{
+      fallbackCopy(text, done);
+    }
+  }
+  function fallbackCopy(text, done){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    done();
+  }
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy') || location.href;
+      copyText(text, function(){ showToast('已复制：' + text); });
+    });
+  });
+  var copyPageBtn = document.getElementById('copyPageBtn');
+  if(copyPageBtn){
+    copyPageBtn.addEventListener('click', function(){
+      copyText(location.href, function(){ showToast('本页链接已复制到剪贴板'); });
+    });
+  }
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      if(navigator.share){
+        navigator.share({ title: document.title, url: location.href }).catch(function(){});
+      }else{
+        showToast('可复制页面链接后分享给家人');
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 留言提交 */
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  if(commentForm){
+    commentForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var val = commentInput.value.trim();
+      if(!val){ showToast('请先写下留言内容'); commentInput.focus(); return; }
+      var div = document.createElement('div');
+      div.className = 'comment';
+      var img = document.createElement('img');
+      img.src = 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=80&q=60';
+      img.alt = '新留言家长的默认头像';
+      img.width = 34; img.height = 34; img.loading = 'lazy';
+      var body = document.createElement('div');
+      var b = document.createElement('b');
+      b.textContent = '匿名家长';
+      body.appendChild(b);
+      body.appendChild(document.createTextNode(val));
+      div.appendChild(img);
+      div.appendChild(body);
+      commentList.insertBefore(div, commentList.firstChild);
+      commentInput.value = '';
+      showToast('留言已发布，感谢分享稀幼儿喂养心得');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+})();
+</script>
+</body>
+</html>
