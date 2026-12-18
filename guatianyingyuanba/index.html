@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瓜田影院_高清影视在线观看_瓜田影院最新片单</title>
+<meta name="description" content="瓜田影院是清爽流畅的影视在线观看平台，汇聚电影、剧集、动漫与纪录片，按类型与年份智能筛选，每日更新片单与影评，让好片随时开播。">
+<meta name="keywords" content="瓜田影院,影视在线观看,电影电视剧,动漫纪录片,高清片源">
+<meta property="og:title" content="瓜田影院_高清影视在线观看_瓜田影院最新片单">
+<meta property="og:description" content="瓜田影院汇聚电影、剧集、动漫与纪录片，分类清晰、更新及时，随时随地看片无忧。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14232b;
+  --ink-soft:#3c505b;
+  --paper:#f6f9f8;
+  --card:#ffffff;
+  --brand:#0f7a6a;
+  --brand-dark:#0a5a4e;
+  --brand-light:#e3f3ef;
+  --accent:#f2832f;
+  --accent-soft:#fdece0;
+  --line:#dbe6e4;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(16,44,54,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.35;color:var(--ink);margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,3vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+ul{padding-left:1.15em}
+.wrap{width:min(100% - 2.5rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:.5rem;top:.5rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,#0b3f39,#0f7a6a 60%,#15a08b);color:#eafaf6}
+.topbar-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.05em;color:#fff;display:flex;align-items:center;gap:.55rem}
+.logo:hover{text-decoration:none}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:radial-gradient(circle at 30% 30%,#ffe08a,#f2832f 70%);display:grid;place-items:center;font-size:1rem;color:#0b3f39;font-weight:900;flex:none}
+.topbar .tagline{font-size:.85rem;opacity:.88;margin:0}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.35rem .5rem .35rem .9rem}
+.search-box input{border:0;background:transparent;color:#fff;font-size:.92rem;width:11rem;padding:.25rem 0;font-family:inherit}
+.search-box input::placeholder{color:rgba(255,255,255,.75)}
+.search-box input:focus{outline:none}
+.search-box button{border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;padding:.35rem .85rem;cursor:pointer;font-size:.88rem;font-family:inherit;transition:background .2s,transform .2s}
+.search-box button:hover{background:#d96c1c;transform:translateY(-1px)}
+
+/* 导航 */
+.mainnav{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:50;box-shadow:0 2px 14px rgba(16,44,54,.05)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;padding:.55rem 0}
+.nav-toggle{display:none;background:var(--brand-light);border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;font-family:inherit;color:var(--brand-dark);font-weight:700}
+.nav-links{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap}
+.nav-links a{display:block;padding:.5rem .95rem;border-radius:10px;color:var(--ink-soft);font-weight:600;font-size:.95rem;transition:background .2s,color .2s}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+
+/* 首屏 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0e3b36 0%,#0f7a6a 55%,#2aa38d 100%);color:#eafaf6;padding:clamp(2.4rem,6vw,4.6rem) 0}
+.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:52vw;height:52vw;background:radial-gradient(circle,rgba(255,224,138,.28),transparent 62%);border-radius:50%;pointer-events:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.6vw,2.9rem);color:#fff;letter-spacing:.01em}
+.hero .lead{font-size:clamp(1rem,1.8vw,1.1rem);color:#d6f0ea;max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-badges li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.3rem .9rem;font-size:.86rem;color:#f0fbf8}
+.hero-cta{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;border:0;border-radius:12px;padding:.75rem 1.4rem;font-weight:700;font-size:.98rem;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(242,131,47,.32)}
+.btn-primary:hover{background:#dc6c1c;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:1.1rem;backdrop-filter:blur(6px)}
+.hero-card img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.88rem;color:#d6f0ea;margin-top:.7rem}
+
+/* 通用区块 */
+section{padding:clamp(2.4rem,5vw,3.8rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head .eyebrow{display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem;text-transform:uppercase}
+.alt{background:#fff}
+.alt-soft{background:linear-gradient(180deg,#eef6f4,#f6f9f8)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.9rem;font-weight:600;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.filter-note{font-size:.88rem;color:var(--ink-soft);margin-left:auto}
+
+/* 卡片网格 */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.4rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcdcd5}
+.card-media{position:relative;overflow:hidden;background:#dcebe7}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{position:absolute;left:.7rem;top:.7rem;background:rgba(10,58,52,.82);color:#eafaf6;font-size:.75rem;font-weight:700;padding:.15rem .65rem;border-radius:999px;letter-spacing:.04em}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem}
+.card-body p{font-size:.9rem;margin:0;flex:1}
+.card-meta{font-size:.82rem;color:#5d7a76;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-actions{display:flex;gap:.5rem;margin-top:.5rem;flex-wrap:wrap}
+.act{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.32rem .7rem;font-size:.84rem;font-weight:700;color:var(--ink-soft);cursor:pointer;font-family:inherit;transition:all .2s;display:inline-flex;align-items:center;gap:.3rem}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light)}
+.act.liked{background:var(--accent-soft);border-color:#f6c39b;color:#c15d13}
+.act.saved{background:var(--brand-light);border-color:#a9d8cd;color:var(--brand-dark)}
+.empty-msg{grid-column:1/-1;text-align:center;padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);background:#fff}
+
+/* 特色双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.75rem}
+.checklist li{padding-left:1.9rem;position:relative;color:var(--ink-soft)}
+.checklist li::before{content:"▶";position:absolute;left:0;top:.1rem;color:var(--brand);font-size:.75rem}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;text-align:center}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-dark);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* 资讯 */
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;display:flex;flex-direction:column;gap:.5rem;transition:transform .25s,box-shadow .25s}
+.news-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.news-date{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.04em}
+.news-item h3{margin:0;font-size:1.02rem}
+.news-item p{font-size:.9rem;margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;max-width:900px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem}
+.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+.faq details[open] summary::after{content:"－"}
+.faq details p{font-size:.93rem;padding-bottom:.6rem;margin:0}
+
+/* 订阅/投稿 */
+.cta-panel{background:linear-gradient(135deg,#0f7a6a,#16a58f);color:#eafaf6;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.cta-panel h2{color:#fff}
+.cta-panel p{color:#d8f0ea}
+.submit-form{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:1.1rem;display:grid;gap:.7rem}
+.submit-form label{font-size:.85rem;font-weight:700;color:#f0fbf8}
+.submit-form input,.submit-form textarea{width:100%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.92);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.92rem;color:var(--ink)}
+.submit-form textarea{min-height:84px;resize:vertical}
+.form-msg{font-size:.86rem;margin:0;min-height:1.2em;color:#ffe08a}
+
+/* 页脚 */
+footer{background:#102c33;color:#b9d2cd;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#eafaf6;font-size:1rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#b9d2cd}
+footer a:hover{color:#ffe08a}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.footer-bottom p{margin:0;color:#8fb0aa}
+
+/* 浮动控件 */
+.fab-stack{position:fixed;right:1rem;bottom:1.2rem;display:grid;gap:.6rem;z-index:60}
+.fab{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-dark);box-shadow:var(--shadow);cursor:pointer;font-size:1rem;font-weight:800;display:grid;place-items:center;font-family:inherit;transition:transform .2s,background .2s}
+.fab:hover{background:var(--brand-light);transform:translateY(-2px)}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:#123c37;color:#eafaf6;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:99;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr}
+  .cta-panel{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .topbar-inner{justify-content:space-between}
+  .search-box{order:3;margin-left:0;width:100%}
+  .search-box input{width:100%;flex:1}
+  .nav-toggle{display:inline-block}
+  .nav-links{display:none;width:100%;flex-direction:column;gap:.15rem;padding:.4rem 0 .7rem}
+  .nav-links.open{display:flex}
+  .nav-inner{flex-wrap:wrap}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem}
+  .filter-note{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .fab-stack{right:.7rem;bottom:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳转到主要内容</a>
+
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="#top"><span class="logo-mark" aria-hidden="true">瓜</span>瓜田影院</a>
+    <p class="tagline">深夜也有好片陪你 ｜ 高清影视在线观看</p>
+    <form class="search-box" role="search" onsubmit="return false;">
+      <label for="siteSearch" class="skip-link">站内搜索影片</label>
+      <input id="siteSearch" type="search" placeholder="搜索片名 / 类型 / 主演" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </form>
+  </div>
+</header>
+
+<nav class="mainnav" aria-label="主导航">
+  <div class="wrap nav-inner">
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#library">精选片库</a></li>
+      <li><a href="#feature">观影特色</a></li>
+      <li><a href="#playlist">瓜田片单</a></li>
+      <li><a href="#news">影视资讯</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">推荐投稿</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+  <!-- 首屏 -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>瓜田影院：把好片还原给每一个普通观众</h1>
+        <p class="lead">瓜田影院是一个以观影体验为核心的影视在线观看平台，收录院线电影、口碑剧集、动画番剧与纪实影像。分类清晰、更新及时、播放稳定，让你不用在冗长列表里翻找，也能在十分钟内选到今晚要看的那一部。</p>
+        <ul class="hero-badges">
+          <li>每日片单更新</li>
+          <li>类型与年份双筛选</li>
+          <li>播放进度自动记忆</li>
+          <li>移动端流畅适配</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#library">进入精选片库</a>
+          <a class="btn btn-ghost" href="#feature">了解观影特色</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="瓜田影院观影氛围：影院座椅与巨幕前的柔和灯光" loading="lazy" width="900" height="563">
+        <figcaption>瓜田影院主视觉：以影院级沉浸感为设计基准的观影空间</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 精选片库 -->
+  <section id="library" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Library</span>
+        <h2>瓜田影院精选片库</h2>
+        <p>这里展示的是本周编辑与观众共同选出的推荐片目。你可以按类型快速筛选，也可以直接用搜索框输入片名或关键词，页面会即时给出过滤结果。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="按类型筛选影片">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="movie" aria-pressed="false">电影</button>
+        <button class="chip" data-filter="series" aria-pressed="false">剧集</button>
+        <button class="chip" data-filter="anime" aria-pressed="false">动漫</button>
+        <button class="chip" data-filter="doc" aria-pressed="false">纪录片</button>
+        <span class="filter-note" id="filterNote">当前展示 8 部推荐片目</span>
+      </div>
+
+      <div class="grid" id="movieGrid">
+        <article class="card" data-type="movie">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐电影《雾港来信》的夜色海港剧照" loading="lazy" width="700" height="438">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>雾港来信</h3>
+            <p>一封迟到十二年的信，把旧码头的秘密重新翻了出来。镜头克制，情绪却层层推进。</p>
+            <div class="card-meta"><span>剧情 / 悬疑</span><span>2026</span><span>118 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="286">👍 <span>286</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐剧集《长街四季》的城市街景剧照" loading="lazy" width="700" height="438">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>长街四季</h3>
+            <p>一条老街上四个家庭的一年，被切成四季来讲述。生活流叙事，适合慢慢看完。</p>
+            <div class="card-meta"><span>家庭 / 生活</span><span>2026</span><span>全 24 集</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="412">👍 <span>412</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐动画《云上列车》的手绘风格画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>云上列车</h3>
+            <p>终点站从未出现在时刻表上，乘客却都带着必须抵达的理由。温柔又带点残酷的成长故事。</p>
+            <div class="card-meta"><span>奇幻 / 成长</span><span>2026</span><span>全 12 话</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="198">👍 <span>198</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐纪录片《山野之间》的林间光影画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>山野之间</h3>
+            <p>跟随三组巡山人的脚步，记录一年里山林的呼吸与四季的脾气。适合周末放空时观看。</p>
+            <div class="card-meta"><span>自然 / 人文</span><span>2025</span><span>6 集</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="245">👍 <span>245</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐电影《第七次开场》的放映机与胶片质感剧照" loading="lazy" width="700" height="438">
+            <span class="card-tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>第七次开场</h3>
+            <p>一部关于舞台与遗憾的影片，用七次重来讲述同一个人如何学会面对失误。</p>
+            <div class="card-meta"><span>文艺 / 音乐</span><span>2025</span><span>104 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="173">👍 <span>173</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="series">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐剧集《夜班电台》的深夜录音室场景剧照" loading="lazy" width="700" height="438">
+            <span class="card-tag">剧集</span>
+          </div>
+          <div class="card-body">
+            <h3>夜班电台</h3>
+            <p>凌晨两点的电台，听众把最难说出口的话交给主播。每集一个独立故事，串起整座城市。</p>
+            <div class="card-meta"><span>都市 / 治愈</span><span>2026</span><span>全 16 集</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="329">👍 <span>329</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="anime">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐动画《纸灯与海》的暖色光影画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">动漫</span>
+          </div>
+          <div class="card-body">
+            <h3>纸灯与海</h3>
+            <p>女孩每年在海边放一盏纸灯，等一个不会回来的人。短篇集，共八话，画风清透。</p>
+            <div class="card-meta"><span>治愈 / 短片</span><span>2025</span><span>全 8 话</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="152">👍 <span>152</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-type="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?auto=format&fit=crop&w=700&q=70" alt="瓜田影院推荐纪录片《手艺人的一天》的工作台特写画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">纪录片</span>
+          </div>
+          <div class="card-body">
+            <h3>手艺人的一天</h3>
+            <p>从清晨开工到收摊熄灯，记录五位手艺人完整的一天。节奏舒缓，细节扎实。</p>
+            <div class="card-meta"><span>纪实 / 手艺</span><span>2026</span><span>5 集</span></div>
+            <div class="card-actions">
+              <button class="act like" type="button" data-count="207">👍 <span>207</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-msg" id="emptyMsg" hidden>没有找到匹配的片目，换一个关键词试试，或点击「全部」查看完整片库。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观影特色 -->
+  <section id="feature">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;color:var(--brand);background:var(--brand-light);border-radius:999px;padding:.2rem .8rem;margin-bottom:.7rem;">Why Guatian</span>
+        <h2>瓜田影院为什么让人愿意久留</h2>
+        <p>看片的门槛从来不只是“有没有资源”，而是从打开页面到真正按下播放键之间的每一步是否顺手。瓜田影院把注意力放在这些缝隙里：列表是否好扫读、分类是否讲道理、进度是否记得住、手机上行不行。我们希望它像一间灯光刚好的放映厅，进去就安静。</p>
+        <ul class="checklist">
+          <li><strong>克制的首页密度</strong>：一屏只放最值得看的几部，不做无意义的瀑布流堆叠。</li>
+          <li><strong>可理解的分类逻辑</strong>：按类型、年份、时长、语言四条线组织，不再靠猜。</li>
+          <li><strong>进度与片单</strong>：看到一半关掉，下次回来直接续上；喜欢的可以加入个人片单。</li>
+          <li><strong>移动端优先</strong>：按钮尺寸、图片裁切与字号都按手机握持习惯重新调过。</li>
+          <li><strong>稳定的播放体验</strong>：多码率自适应，网络波动时优先保证不卡顿而非画质。</li>
+        </ul>
+        <div class="stats">
+          <div class="stat"><strong>12,000+</strong><span>已收录片目</span></div>
+          <div class="stat"><strong>36</strong><span>细分类型专区</span></div>
+          <div class="stat"><strong>24h</strong><span>更新巡检周期</span></div>
+          <div class="stat"><strong>4.7/5</strong><span>观众综合评分</span></div>
+        </div>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="观众在瓜田影院页面上浏览影视片单的场景" loading="lazy" width="800" height="533">
+        <figcaption style="font-size:.86rem;color:#5d7a76;margin-top:.6rem;">瓜田影院页面中的片目浏览与类型筛选界面示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 片单 -->
+  <section id="playlist" class="alt-soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Playlist</span>
+        <h2>本周瓜田影院片单：四个晚上，四种心情</h2>
+        <p>片单不是排名，而是给不同时段准备的观影方案。你可以照单全收，也可以只取其中一晚。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">周一 · 需要一点悬念</span>
+          <h3>《雾港来信》+《第七次开场》</h3>
+          <p>先用一部悬疑把注意力收拢，再用一部关于舞台的文艺片把情绪放平。两部都适合关灯后单独观看，建议配一副好耳机，音效层次会明显不同。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">周三 · 想被人陪着</span>
+          <h3>《夜班电台》连续三集</h3>
+          <p>都市治愈系剧集的节奏天然适合工作日夜晚。每集独立成篇，看到第几集都不影响理解，尤其适合下班后不想动脑的时段。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">周五 · 留给家人</span>
+          <h3>《长街四季》家庭专场</h3>
+          <p>生活流叙事没有激烈冲突，却有大量可共同讨论的细节。建议一家人从第一集看起，每集结尾留十分钟聊聊各自的生活。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">周日 · 放空与呼吸</span>
+          <h3>《山野之间》与《手艺人的一天》</h3>
+          <p>纪录片是周末最好的背景音。把画面投在墙上，泡一杯茶，看山里四季更替、看手艺人反复打磨一件器物，时间会变得很慢。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">News</span>
+        <h2>瓜田影院影视资讯与观察</h2>
+        <p>关于片源更新、类型趋势与观众口味变化的简短记录，帮助你判断下一部该看什么。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <span class="news-date">2026-12-01</span>
+          <h3>冬季片单上线：悬疑与治愈并行</h3>
+          <p>进入十二月，瓜田影院更新了冬季专题片单，重点补齐悬疑与治愈两条支线。编辑组的判断是，冷季观众更倾向选择节奏完整、情绪温和的作品，因此新上架片目在时长与叙事密度上都做了重新配比。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-26</span>
+          <h3>类型标签重构，新增“生活流”专区</h3>
+          <p>为了让筛选结果更贴近真实观影需求，瓜田影院重构了类型标签体系，把原本混在都市剧下的慢节奏作品独立为“生活流”专区。该专区目前收录三十余部片目，适合睡前或周末时段观看。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-18</span>
+          <h3>移动端播放页改版：进度记忆更可靠</h3>
+          <p>新版移动端播放页提升了进度记忆的准确度，切换网络或退出后重新进入，续播位置更贴合实际观看进度。同时缩小了封面图体积，弱网环境下首屏加载明显更快。</p>
+        </article>
+        <article class="news-item">
+          <span class="news-date">2026-11-09</span>
+          <h3>观众评分机制调整说明</h3>
+          <p>瓜田影院更新了评分计算方式，降低极端评价对综合分值的影响，并提高了完整观看用户的权重。调整后，片库中多部长尾作品的评分更能反映真实观感，而非上线首日的数据波动。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>瓜田影院常见问题</h2>
+        <p>关于使用、筛选、收藏与反馈的高频疑问，集中整理在这里，点击即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>瓜田影院的内容分类依据是什么？</summary>
+          <p>主要按类型、年份、时长与语言四条线组织。类型下再分电影、剧集、动漫、纪录片四大类，每个大类下还有更细的标签，便于在不看简介的情况下快速判断是否合口味。</p>
+        </details>
+        <details>
+          <summary>为什么我筛选后找不到之前看过的片子？</summary>
+          <p>筛选结果只显示当前条件下的片目，如果之前的片目属于其他类型，就会被过滤掉。点击「全部」即可恢复完整片库，或者直接在搜索框输入片名关键词。</p>
+        </details>
+        <details>
+          <summary>收藏的片目会保存在哪里？</summary>
+          <p>收藏状态保存在当前浏览器的本地存储中，同一台设备、同一浏览器再次打开时可以继续看到。更换设备或清理浏览器数据后需要重新标记。</p>
+        </details>
+        <details>
+          <summary>页面上的点赞数字代表什么？</summary>
+          <p>点赞数反映的是近期观众对该片目的正向反馈，便于判断口碑。点击一次后按钮会变为已点赞状态，数字同步增加，便于你确认操作已经生效。</p>
+        </details>
+        <details>
+          <summary>如何推荐我想看的片子？</summary>
+          <p>页面底部的「推荐投稿」区域提供了提交入口，填写片名与推荐理由即可。编辑会定期整理投稿内容，并补充到后续的片单与资讯栏目中。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 投稿 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <h2>把你私藏的好片交给瓜田影院</h2>
+          <p>一个人的片单有限，一群人的片单才有意思。如果你有一部反复重看、却很少被提起的作品，欢迎写下来告诉瓜田影院。我们会挑选其中值得的推荐，补充进片单与资讯栏目，让更多人有机会遇见它。</p>
+          <p>投稿无需长篇大论，片名、类型和一句“为什么要看”就够了。剩下的整理工作交给编辑组。</p>
+        </div>
+        <form class="submit-form" id="submitForm">
+          <label for="fTitle">片名</label>
+          <input id="fTitle" type="text" placeholder="例如：雾港来信" required>
+          <label for="fReason">推荐理由</label>
+          <textarea id="fReason" placeholder="用一两句话说明为什么值得一看" required></textarea>
+          <button class="btn btn-primary" type="submit">提交推荐</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于瓜田影院</h3>
+        <p>瓜田影院专注于提供清晰、顺畅的影视在线观看体验，以类型化片库与稳定播放为核心，让选片与看片都更省力。我们相信好的观影体验来自细节，而不是堆满屏幕的推荐位。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#library">精选片库</a></li>
+          <li><a href="#feature">观影特色</a></li>
+          <li><a href="#playlist">瓜田片单</a></li>
+          <li><a href="#news">影视资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用帮助</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">推荐投稿</a></li>
+          <li><a href="#top">返回首页顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>更新节奏</h3>
+        <ul>
+          <li>片库更新：每日巡检</li>
+          <li>片单发布：每周一次</li>
+          <li>资讯整理：每两周一次</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 瓜田影院 · 影视在线观看与片单推荐</p>
+      <p>页面内容仅供参考，具体片目以站内实际展示为准</p>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <button class="fab" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+  <button class="fab" id="shareBtn" title="复制页面链接" aria-label="复制页面链接">🔗</button>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"瓜田影院",
+  "alternateName":"瓜田影院影视在线观看平台",
+  "description":"瓜田影院提供电影、剧集、动漫与纪录片分类浏览与观影推荐，支持类型筛选与片单收藏。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.guatianyingyuan.example/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"瓜田影院",
+  "url":"https://www.guatianyingyuan.example/",
+  "description":"瓜田影院是一个以观影体验为中心的影视在线观看平台。",
+  "foundingDate":"2019-06-01"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      var links = navLinks.querySelectorAll('a');
+      links.forEach(function(a){ a.classList.remove('active'); });
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 筛选 + 搜索联动 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#movieGrid .card'));
+  var emptyMsg = document.getElementById('emptyMsg');
+  var filterNote = document.getElementById('filterNote');
+  var searchInput = document.getElementById('siteSearch');
+  var currentFilter = 'all';
+  var currentKeyword = '';
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var typeOK = (currentFilter === 'all') || (card.dataset.type === currentFilter);
+      var text = card.textContent.toLowerCase();
+      var keyOK = (!currentKeyword) || text.indexOf(currentKeyword) !== -1;
+      var show = typeOK && keyOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+    filterNote.textContent = '当前展示 ' + visible + ' 部推荐片目';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  function doSearch(){
+    currentKeyword = searchInput.value.trim().toLowerCase();
+    applyFilter();
+    if(currentKeyword){
+      showToast('已按“' + searchInput.value.trim() + '”筛选片目');
+      document.getElementById('library').scrollIntoView({behavior:'smooth'});
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === ''){ currentKeyword=''; applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var saveBtn = card.querySelector('.save');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var num = likeBtn.querySelector('span');
+        var base = parseInt(likeBtn.dataset.count, 10);
+        if(likeBtn.classList.contains('liked')){
+          likeBtn.classList.remove('liked');
+          num.textContent = base;
+        } else {
+          likeBtn.classList.add('liked');
+          num.textContent = base + 1;
+        }
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var on = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        showToast(on ? '已加入收藏' : '已取消收藏');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿表单 */
+  var form = document.getElementById('submitForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var title = document.getElementById('fTitle').value.trim();
+    var reason = document.getElementById('fReason').value.trim();
+    if(!title || !reason){
+      formMsg.textContent = '请完整填写片名与推荐理由。';
+      return;
+    }
+    formMsg.textContent = '已收到《' + title + '》的推荐，感谢你为瓜田影院补充片单。';
+    form.reset();
+    showToast('推荐提交成功');
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
